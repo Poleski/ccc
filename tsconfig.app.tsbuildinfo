@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/MediaSearchInput.tsx","./src/components/ResultCard.tsx","./src/services/tmdb.ts","./src/utils/intersection.test.ts","./src/utils/intersection.ts"],"version":"5.6.3"}
