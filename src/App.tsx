@@ -1,9 +1,13 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { MediaSearchInput } from './components/MediaSearchInput';
 import { ResultCard } from './components/ResultCard';
-import { getFirstTvEpisodeAppearances, normalizeMediaCredits } from './services/tmdb';
+import {
+  getFirstTvEpisodeAppearances,
+  getPersonExternalIds,
+  normalizeMediaCredits,
+} from './services/tmdb';
 import type { Media, PersonResult } from './types';
-import { intersectPeople } from './utils/intersection';
+import { intersectPeople, sortCastResults, sortCrewResults } from './utils/intersection';
 import './App.css';
 
 export default function App() {
@@ -12,12 +16,37 @@ export default function App() {
   const [results, setResults] = useState<PersonResult[] | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
+  const resultsRef = useRef<HTMLElement>(null);
+  const [shouldScrollToResults, setShouldScrollToResults] = useState(false);
 
-  async function compare() {
+  useEffect(() => {
+    if (!shouldScrollToResults || loading) return;
+    if (results !== null || error) {
+      let secondFrame = 0;
+      const firstFrame = window.requestAnimationFrame(() => {
+        secondFrame = window.requestAnimationFrame(() => {
+          resultsRef.current?.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start',
+          });
+          setShouldScrollToResults(false);
+        });
+      });
+      return () => {
+        window.cancelAnimationFrame(firstFrame);
+        window.cancelAnimationFrame(secondFrame);
+      };
+    }
+  }, [error, loading, results, shouldScrollToResults]);
+
+  async function compare(event?: React.MouseEvent<HTMLButtonElement>) {
+    event?.preventDefault();
+    event?.currentTarget.blur();
     if (!first || !second) return;
     setLoading(true);
     setError('');
     setResults(null);
+    setShouldScrollToResults(true);
 
     try {
       const [firstPeople, secondPeople] = await Promise.all([
@@ -42,6 +71,9 @@ export default function App() {
           );
         });
       }));
+      await Promise.all(sharedPeople.map(async (person) => {
+        person.imdbId = await getPersonExternalIds(person.id);
+      }));
       setResults(sharedPeople);
     } catch (caught) {
       setError(caught instanceof Error ? caught.message : 'Could not load credits.');
@@ -54,7 +86,20 @@ export default function App() {
     setter(media);
     setResults(null);
     setError('');
+    setShouldScrollToResults(false);
   }
+
+  const castResults = sortCastResults(results?.filter((person) =>
+    Object.values(person.rolesByMedia).some((credits) =>
+      credits.some((credit) => credit.role === 'Character'),
+    ),
+  ) ?? []);
+
+  const crewResults = sortCrewResults(results?.filter((person) =>
+    Object.values(person.rolesByMedia).some((credits) =>
+      credits.some((credit) => credit.role !== 'Character'),
+    ),
+  ) ?? []);
 
   return (
     <main className="page-shell">
@@ -90,7 +135,12 @@ export default function App() {
         </button>
       </section>
 
-      <section className="results" aria-live="polite" aria-busy={loading}>
+      <section
+        ref={resultsRef}
+        className="results"
+        aria-live="polite"
+        aria-busy={loading}
+      >
         {error && (
           <div className="status-message error-message">
             <strong>Could not load credits</strong>
@@ -105,15 +155,46 @@ export default function App() {
         )}
         {!error && results !== null && results.length > 0 && first && second && (
           <>
-            <div className="results-heading">
-              <p>Shared people</p>
-              <strong>{results.length} found</strong>
-            </div>
-            <div className="person-grid">
-              {results.map((person) => (
-                <ResultCard key={person.id} person={person} media={[first, second]} />
-              ))}
-            </div>
+            <details className="result-accordion" open>
+              <summary>
+                <span>Cast</span>
+                <strong>{castResults.length}</strong>
+              </summary>
+              {castResults.length > 0 ? (
+                <div className="person-grid">
+                  {castResults.map((person) => (
+                    <ResultCard
+                      key={`cast-${person.id}`}
+                      person={person}
+                      media={[first, second]}
+                      section="cast"
+                    />
+                  ))}
+                </div>
+              ) : (
+                <div className="accordion-empty">No shared cast members found.</div>
+              )}
+            </details>
+            <details className="result-accordion">
+              <summary>
+                <span>Crew</span>
+                <strong>{crewResults.length}</strong>
+              </summary>
+              {crewResults.length > 0 ? (
+                <div className="person-grid">
+                  {crewResults.map((person) => (
+                    <ResultCard
+                      key={`crew-${person.id}`}
+                      person={person}
+                      media={[first, second]}
+                      section="crew"
+                    />
+                  ))}
+                </div>
+              ) : (
+                <div className="accordion-empty">No shared crew members found.</div>
+              )}
+            </details>
           </>
         )}
       </section>

@@ -1,0 +1,1494 @@
+{
+  "media": [
+    {
+      "id": 1396,
+      "mediaType": "tv",
+      "title": "Breaking Bad",
+      "year": "2008",
+      "posterPath": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg"
+    },
+    {
+      "id": 60059,
+      "mediaType": "tv",
+      "title": "Better Call Saul",
+      "year": "2015",
+      "posterPath": "/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg"
+    }
+  ],
+  "results": [
+    {
+      "id": 84497,
+      "name": "Aaron Paul",
+      "profilePath": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Jesse Pinkman",
+            "episode": null
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Jesse Pinkman",
+            "episode": "S06E11"
+          }
+        ]
+      },
+      "popularity": 2.8789,
+      "castOrderByMedia": {
+        "tv:1396": 1,
+        "tv:60059": 1162
+      },
+      "imdbId": "nm0666739"
+    },
+    {
+      "id": 111338,
+      "name": "Adam Bernstein",
+      "profilePath": "/mnob89jXPcPfW85PPw7tTPCKSig.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 1.058,
+      "imdbId": "nm0002835"
+    },
+    {
+      "id": 1217934,
+      "name": "Betsy Brandt",
+      "profilePath": "/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Marie Schrader",
+            "episode": null
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Marie Schrader",
+            "episode": "S06E13"
+          }
+        ]
+      },
+      "popularity": 1.4988,
+      "castOrderByMedia": {
+        "tv:1396": 5,
+        "tv:60059": 1185
+      },
+      "imdbId": "nm1336827"
+    },
+    {
+      "id": 59410,
+      "name": "Bob Odenkirk",
+      "profilePath": "/rF0Lb6SBhGSTvjRffmlKRSeI3jE.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Saul Goodman",
+            "episode": "S02E08"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Jimmy McGill",
+            "episode": null
+          }
+        ]
+      },
+      "popularity": 3.3937,
+      "castOrderByMedia": {
+        "tv:1396": 7,
+        "tv:60059": 0
+      },
+      "imdbId": "nm0644022"
+    },
+    {
+      "id": 18320,
+      "name": "Bronwen Hughes",
+      "profilePath": "/uHO8CZKpu4LLpcuPwB1lfhccgWs.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 0.47,
+      "imdbId": "nm0400486"
+    },
+    {
+      "id": 17419,
+      "name": "Bryan Cranston",
+      "profilePath": "/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Walter White",
+            "episode": null
+          },
+          {
+            "role": "Director"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Walter White",
+            "episode": "S06E11"
+          }
+        ]
+      },
+      "popularity": 3.5033,
+      "castOrderByMedia": {
+        "tv:1396": 0,
+        "tv:60059": 1184
+      },
+      "imdbId": "nm0186505"
+    },
+    {
+      "id": 53255,
+      "name": "Cesar Garcia",
+      "profilePath": "/ry4IVQM4n3v7Br9S6AibYKar1Dy.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "No-Doze",
+            "episode": "S01E06"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "No-Doze",
+            "episode": "S01E02"
+          }
+        ]
+      },
+      "popularity": 0.7448,
+      "castOrderByMedia": {
+        "tv:1396": 515,
+        "tv:60059": 601
+      },
+      "imdbId": "nm1075323"
+    },
+    {
+      "id": 1212287,
+      "name": "Colin Bucksey",
+      "profilePath": "/apHHMfnkCVna1iYR3K5PA0TQ14D.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 0.7591,
+      "imdbId": "nm0118778"
+    },
+    {
+      "id": 1371007,
+      "name": "Daniel Moncada",
+      "profilePath": "/pfR9dEo0RWq62rNqzclqx0zUQmp.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Leonel Salamanca",
+            "episode": "S03E01"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Leonel Salamanca",
+            "episode": "S02E06"
+          }
+        ]
+      },
+      "popularity": 1.0834,
+      "castOrderByMedia": {
+        "tv:1396": 667,
+        "tv:60059": 1098
+      },
+      "imdbId": "nm3718379"
+    },
+    {
+      "id": 82167,
+      "name": "David Costabile",
+      "profilePath": "/jTouM1QK24TXy5Q3T40t4AhR8GH.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Gale Boetticher",
+            "episode": "S03E06"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Gale Boetticher",
+            "episode": "S04E03"
+          }
+        ]
+      },
+      "popularity": 2.7476,
+      "castOrderByMedia": {
+        "tv:1396": 584,
+        "tv:60059": 915
+      },
+      "imdbId": "nm0182345"
+    },
+    {
+      "id": 1237876,
+      "name": "David Ury",
+      "profilePath": "/7PxPrnttpomJ9FuX4iSUwapRqR3.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Spooge",
+            "episode": "S02E05"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Spooge",
+            "episode": "S06E04"
+          }
+        ]
+      },
+      "popularity": 0.8312,
+      "castOrderByMedia": {
+        "tv:1396": 524,
+        "tv:60059": 1021
+      },
+      "imdbId": "nm1352845"
+    },
+    {
+      "id": 14329,
+      "name": "Dean Norris",
+      "profilePath": "/mKRrEbsxAX3ro700HsViFArRM7l.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Hank Schrader",
+            "episode": null
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Hank Schrader",
+            "episode": "S05E03"
+          }
+        ]
+      },
+      "popularity": 3.1651,
+      "castOrderByMedia": {
+        "tv:1396": 4,
+        "tv:60059": 531
+      },
+      "imdbId": "nm0606487"
+    },
+    {
+      "id": 239997,
+      "name": "Debrianna Mansini",
+      "profilePath": "/xG3T8QWMmEgD47tyWGOy4NibYMN.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Fran",
+            "episode": "S05E02"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Fran",
+            "episode": "S02E05"
+          }
+        ]
+      },
+      "popularity": 0.5497,
+      "castOrderByMedia": {
+        "tv:1396": 610,
+        "tv:60059": 849
+      },
+      "imdbId": "nm1833916"
+    },
+    {
+      "id": 18300,
+      "name": "Eddie J. Fernandez",
+      "profilePath": "/3PKetF8v4zTVVhWsVxNUPjUOjxQ.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Cartel Gunman #1",
+            "episode": "S03E13"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Billboard Worker",
+            "episode": "S01E04"
+          }
+        ]
+      },
+      "popularity": 0.655,
+      "castOrderByMedia": {
+        "tv:1396": 563,
+        "tv:60059": 612
+      },
+      "imdbId": "nm0272961"
+    },
+    {
+      "id": 1283043,
+      "name": "Eric Steinig",
+      "profilePath": "/13k3JlULwttWFfCByfOcwMpQsmv.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Mike's Security Team Member",
+            "episode": "S04E07",
+            "additionalRoleCount": 1
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Nick",
+            "episode": "S04E02"
+          }
+        ]
+      },
+      "popularity": 0.4324,
+      "castOrderByMedia": {
+        "tv:1396": 805,
+        "tv:60059": 1083
+      },
+      "imdbId": "nm5266231"
+    },
+    {
+      "id": 116233,
+      "name": "Franc Ross",
+      "profilePath": "/ryhu0C5dAatcI2vDpi2crx0NbBE.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Ira",
+            "episode": "S05E03"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Ira",
+            "episode": "S04E03"
+          }
+        ]
+      },
+      "popularity": 0.4221,
+      "castOrderByMedia": {
+        "tv:1396": 611,
+        "tv:60059": 847
+      },
+      "imdbId": "nm0743404"
+    },
+    {
+      "id": 1223203,
+      "name": "Gennifer Hutchison",
+      "profilePath": "/b9aW3OIGhVOv7m8QdIzX87Bs4hl.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          },
+          {
+            "role": "Writer"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Writer"
+          }
+        ]
+      },
+      "popularity": 0.5675,
+      "imdbId": "nm1112464"
+    },
+    {
+      "id": 4808,
+      "name": "Giancarlo Esposito",
+      "profilePath": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Gustavo Fring",
+            "episode": "S02E11"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Gus Fring",
+            "episode": "S03E02"
+          },
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 3.8882,
+      "castOrderByMedia": {
+        "tv:1396": 6,
+        "tv:60059": 7
+      },
+      "imdbId": "nm0002064"
+    },
+    {
+      "id": 66148,
+      "name": "Javier Grajeda",
+      "profilePath": "/unwjwqAcrfnIcpDv9EcnlgfD67p.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Juan Bolsa",
+            "episode": "S03E03"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Juan Bolsa",
+            "episode": "S03E04"
+          }
+        ]
+      },
+      "popularity": 0.8956,
+      "castOrderByMedia": {
+        "tv:1396": 588,
+        "tv:60059": 1093
+      },
+      "imdbId": "nm0334462"
+    },
+    {
+      "id": 136152,
+      "name": "JB Blanc",
+      "profilePath": "/fHLyXboPlBDo1aoAl085YqaPjO8.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Barry Goodman",
+            "episode": "S04E11"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Dr. Barry Goodman",
+            "episode": "S03E03"
+          }
+        ]
+      },
+      "popularity": 1.1776,
+      "castOrderByMedia": {
+        "tv:1396": 605,
+        "tv:60059": 834
+      },
+      "imdbId": "nm1072611"
+    },
+    {
+      "id": 191897,
+      "name": "Jennifer Hasty",
+      "profilePath": "/93wJj5pTLByM4PtGrZdzAyF0dQd.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Stephanie Doswell",
+            "episode": "S04E03"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Real Estate Agent",
+            "episode": "S02E07"
+          }
+        ]
+      },
+      "popularity": 0.595,
+      "castOrderByMedia": {
+        "tv:1396": 573,
+        "tv:60059": 693
+      },
+      "imdbId": "nm1859626"
+    },
+    {
+      "id": 582668,
+      "name": "Jeremiah Bitsui",
+      "profilePath": "/jB4u8jekprqQeB0xhdB4YSgO8FG.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Victor",
+            "episode": "S02E11",
+            "additionalRoleCount": 1
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Victor",
+            "episode": "S03E02"
+          }
+        ]
+      },
+      "popularity": 0.7449,
+      "castOrderByMedia": {
+        "tv:1396": 622,
+        "tv:60059": 1080
+      },
+      "imdbId": "nm0084497"
+    },
+    {
+      "id": 1260529,
+      "name": "Jesus Jr.",
+      "profilePath": "/g9FFHKY95LLALg7DuqeX6akAJSG.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Gonzo",
+            "episode": "S01E06"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Gonzo",
+            "episode": "S01E02"
+          }
+        ]
+      },
+      "popularity": 0.4263,
+      "castOrderByMedia": {
+        "tv:1396": 516,
+        "tv:60059": 600
+      },
+      "imdbId": "nm2636838"
+    },
+    {
+      "id": 29862,
+      "name": "Jim Beaver",
+      "profilePath": "/mvawGDw5ge5rxgMKhTSggasOyin.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Lawson",
+            "episode": "S04E02"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Lawson",
+            "episode": "S02E04"
+          }
+        ]
+      },
+      "popularity": 2.0245,
+      "castOrderByMedia": {
+        "tv:1396": 603,
+        "tv:60059": 504
+      },
+      "imdbId": "nm0064769"
+    },
+    {
+      "id": 205639,
+      "name": "Jim McKay",
+      "profilePath": "/hrrBk9T8Ds0UH9NKds1gkbJioTo.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 0.6267,
+      "imdbId": "nm0570995"
+    },
+    {
+      "id": 92495,
+      "name": "John Koyama",
+      "profilePath": "/AwtHbt8qO7D3EFonG5lqml8xgwb.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Emilio Koyama",
+            "episode": "S01E01"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Emilio Koyama",
+            "episode": "S06E12"
+          }
+        ]
+      },
+      "popularity": 0.6507,
+      "castOrderByMedia": {
+        "tv:1396": 703,
+        "tv:60059": 1163
+      },
+      "imdbId": "nm0468697"
+    },
+    {
+      "id": 29924,
+      "name": "John Shiban",
+      "profilePath": "/rdmBnBQnxAab2FE2CP6A6hGnUXT.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          },
+          {
+            "role": "Writer"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 0.571,
+      "imdbId": "nm0793062"
+    },
+    {
+      "id": 783,
+      "name": "Jonathan Banks",
+      "profilePath": "/lIZZPQLEstz7DkETN4Q9fHp7jjV.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Mike Ehrmantraut",
+            "episode": "S02E13"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Mike Ehrmantraut",
+            "episode": null
+          }
+        ]
+      },
+      "popularity": 3.4419,
+      "castOrderByMedia": {
+        "tv:1396": 9,
+        "tv:60059": 1
+      },
+      "imdbId": "nm0052186"
+    },
+    {
+      "id": 1834391,
+      "name": "Julia Minesci",
+      "profilePath": "/gnaYzsPxBlevEzeH4nUTdWFTuCa.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Wendy",
+            "episode": "S01E03",
+            "additionalRoleCount": 1
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Wendy",
+            "episode": "S06E04"
+          }
+        ]
+      },
+      "popularity": 0.4682,
+      "castOrderByMedia": {
+        "tv:1396": 709,
+        "tv:60059": 1024
+      },
+      "imdbId": "nm2928008"
+    },
+    {
+      "id": 1215836,
+      "name": "Kyle Bornheimer",
+      "profilePath": "/79KUwXqB2FdKqxsAMppkJ8Aa78e.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Ken Wins",
+            "episode": "S01E04"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Ken Wins",
+            "episode": "S02E01"
+          }
+        ]
+      },
+      "popularity": 0.8876,
+      "castOrderByMedia": {
+        "tv:1396": 503,
+        "tv:60059": 655
+      },
+      "imdbId": "nm1531180"
+    },
+    {
+      "id": 42279,
+      "name": "Laura Fraser",
+      "profilePath": "/4aD3xDLA22CIf6jdK0IAs75h8pp.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Lydia Rodarte-Quayle",
+            "episode": "S05E02"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Lydia Rodarte-Quayle",
+            "episode": "S03E06"
+          }
+        ]
+      },
+      "popularity": 2.2151,
+      "castOrderByMedia": {
+        "tv:1396": 723,
+        "tv:60059": 833
+      },
+      "imdbId": "nm0292182"
+    },
+    {
+      "id": 564348,
+      "name": "Lavell Crawford",
+      "profilePath": "/mvDs3bWKicnC98nGJNqrm4NaALd.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Huell",
+            "episode": "S04E01"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Huell Babineaux",
+            "episode": "S03E05"
+          }
+        ]
+      },
+      "popularity": 0.8759,
+      "castOrderByMedia": {
+        "tv:1396": 637,
+        "tv:60059": 1028
+      },
+      "imdbId": "nm1089417"
+    },
+    {
+      "id": 945491,
+      "name": "Luis Moncada",
+      "profilePath": "/t3H7bTAu3lYKvHAEYtevOd91kzx.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Marco Salamanca",
+            "episode": "S03E01"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Marco Salamanca",
+            "episode": "S02E06"
+          }
+        ]
+      },
+      "popularity": 0.7892,
+      "castOrderByMedia": {
+        "tv:1396": 551,
+        "tv:60059": 1097
+      },
+      "imdbId": "nm1616991"
+    },
+    {
+      "id": 1173,
+      "name": "Mark Margolis",
+      "profilePath": "/rT5TYJIPLBkTqsrUs00AixGeaMM.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Tío Salamanca",
+            "episode": "S02E02"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Hector Salamanca",
+            "episode": "S02E05"
+          }
+        ]
+      },
+      "popularity": 1.7857,
+      "castOrderByMedia": {
+        "tv:1396": 673,
+        "tv:60059": 1099
+      },
+      "imdbId": "nm0546797"
+    },
+    {
+      "id": 1046460,
+      "name": "Max Arciniega",
+      "profilePath": "/eqKAJKPpt41KpsLIkkBnAY4HMAL.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Krazy-8",
+            "episode": "S01E01"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Domingo Molina",
+            "episode": "S02E04"
+          }
+        ]
+      },
+      "popularity": 0.9898,
+      "castOrderByMedia": {
+        "tv:1396": 504,
+        "tv:60059": 893
+      },
+      "imdbId": "nm1362980"
+    },
+    {
+      "id": 1223199,
+      "name": "Melissa Bernstein",
+      "profilePath": "/rSztwqMUIko8RkmwjxBse1XDW3g.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Student on Bus (uncredited)",
+            "episode": "S01E01"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 0.7117,
+      "castOrderByMedia": {
+        "tv:1396": 853
+      },
+      "imdbId": "nm2214628"
+    },
+    {
+      "id": 52034,
+      "name": "Michael Slovis",
+      "profilePath": "/6L2U9eY6YisJlxlmQEwims8Gkf3.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 0.5284,
+      "imdbId": "nm0806252"
+    },
+    {
+      "id": 29779,
+      "name": "Michelle MacLaren",
+      "profilePath": "/3LcH5eNiysMWaepARllVrS4Dzn7.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 1.0058,
+      "imdbId": "nm0533713"
+    },
+    {
+      "id": 11915,
+      "name": "Nigel Gibbs",
+      "profilePath": "/eqDPaZWlBOriugBzUoy9ES4HKdA.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Tim Roberts",
+            "episode": "S02E02"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Detective Tim Roberts",
+            "episode": "S05E06"
+          }
+        ]
+      },
+      "popularity": 0.7791,
+      "castOrderByMedia": {
+        "tv:1396": 668,
+        "tv:60059": 989
+      },
+      "imdbId": "nm0316708"
+    },
+    {
+      "id": 6701,
+      "name": "Norbert Weisser",
+      "profilePath": "/A2QeLaigXmj1dtJHVLl27N8qNFd.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Peter Schuler",
+            "episode": "S05E02"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Peter Schuler",
+            "episode": "S05E07"
+          }
+        ]
+      },
+      "popularity": 0.8356,
+      "castOrderByMedia": {
+        "tv:1396": 607,
+        "tv:60059": 566
+      },
+      "imdbId": "nm0919256"
+    },
+    {
+      "id": 24951,
+      "name": "Peter Gould",
+      "profilePath": "/a2dJSpUiXQ2NAxqSzztr6WsnhOJ.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          },
+          {
+            "role": "Writer"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          },
+          {
+            "role": "Writer"
+          },
+          {
+            "role": "Creator"
+          }
+        ]
+      },
+      "popularity": 0.9283,
+      "imdbId": "nm0332467"
+    },
+    {
+      "id": 159334,
+      "name": "Ray Campbell",
+      "profilePath": "/nbapP8LvO1KZrmlpNWthEP40H75.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Tyrus Kitt",
+            "episode": "S04E02"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Tyrus Kitt",
+            "episode": "S03E03"
+          }
+        ]
+      },
+      "popularity": 0.818,
+      "castOrderByMedia": {
+        "tv:1396": 599,
+        "tv:60059": 1082
+      },
+      "imdbId": "nm1530474"
+    },
+    {
+      "id": 58650,
+      "name": "Raymond Cruz",
+      "profilePath": "/ndhc53yEQeeFn01QoOxtPa6GroU.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Tuco Salamanca",
+            "episode": "S01E06"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Tuco Salamanca",
+            "episode": "S01E01"
+          }
+        ]
+      },
+      "popularity": 1.6666,
+      "castOrderByMedia": {
+        "tv:1396": 674,
+        "tv:60059": 505
+      },
+      "imdbId": "nm0190441"
+    },
+    {
+      "id": 5694,
+      "name": "Robert Forster",
+      "profilePath": "/vGDifxN2PnO69rnpg6FoWkocFCD.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Ed",
+            "episode": "S05E15"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Ed",
+            "episode": "S05E01"
+          }
+        ]
+      },
+      "popularity": 2.1537,
+      "castOrderByMedia": {
+        "tv:1396": 647,
+        "tv:60059": 511
+      },
+      "imdbId": "nm0001233"
+    },
+    {
+      "id": 1260554,
+      "name": "Sarah Minnich",
+      "profilePath": "/b9HKZ5Q4RmMKhiDfIGHzADmZ45c.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Party Girl",
+            "episode": "S04E02"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Brenda",
+            "episode": "S01E01"
+          }
+        ]
+      },
+      "popularity": 0.725,
+      "castOrderByMedia": {
+        "tv:1396": 572,
+        "tv:60059": 824
+      },
+      "imdbId": "nm2075924"
+    },
+    {
+      "id": 1214396,
+      "name": "Scott Winant",
+      "profilePath": "/6B7nTUfpOW714j6A1GO0obiggX7.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 0.5149,
+      "imdbId": "nm0934525"
+    },
+    {
+      "id": 175895,
+      "name": "Steve Stafford",
+      "profilePath": null,
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "DEA Agent",
+            "episode": "S05E16"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Helicopter Pilot",
+            "episode": "S02E08"
+          }
+        ]
+      },
+      "popularity": 0.4119,
+      "castOrderByMedia": {
+        "tv:1396": 657,
+        "tv:60059": 706
+      },
+      "imdbId": "nm0821344"
+    },
+    {
+      "id": 1159,
+      "name": "Steven Bauer",
+      "profilePath": "/eMSeKPgfilE2v5VcmwSt5pxbp0x.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Don Eladio",
+            "episode": "S04E08"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Don Eladio",
+            "episode": "S03E04"
+          }
+        ]
+      },
+      "popularity": 2.0189,
+      "castOrderByMedia": {
+        "tv:1396": 594,
+        "tv:60059": 1094
+      },
+      "imdbId": "nm0000874"
+    },
+    {
+      "id": 61535,
+      "name": "Steven Michael Quezada",
+      "profilePath": "/pVYrDkwI6GWvCNL2kJhpDJfBFyd.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Steven Gomez",
+            "episode": "S01E01"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Steven Gomez",
+            "episode": "S05E03"
+          }
+        ]
+      },
+      "popularity": 0.8403,
+      "castOrderByMedia": {
+        "tv:1396": 8,
+        "tv:60059": 532
+      },
+      "imdbId": "nm2366374"
+    },
+    {
+      "id": 19491,
+      "name": "Stoney Westmoreland",
+      "profilePath": null,
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Policeman",
+            "episode": "S03E03"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Officer Saxton",
+            "episode": "S02E01"
+          }
+        ]
+      },
+      "popularity": 0.4348,
+      "castOrderByMedia": {
+        "tv:1396": 539,
+        "tv:60059": 500
+      },
+      "imdbId": "nm0922899"
+    },
+    {
+      "id": 178654,
+      "name": "T.C. Warner",
+      "profilePath": null,
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Pediatric Nurse",
+            "episode": "S04E12"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Hospital Nurse",
+            "episode": "S01E05"
+          }
+        ]
+      },
+      "popularity": 0.2572,
+      "castOrderByMedia": {
+        "tv:1396": 596,
+        "tv:60059": 619
+      },
+      "imdbId": "nm0912604"
+    },
+    {
+      "id": 1193575,
+      "name": "Terry McDonough",
+      "profilePath": null,
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          }
+        ]
+      },
+      "popularity": 0.4127,
+      "imdbId": "nm0568192"
+    },
+    {
+      "id": 103009,
+      "name": "Thomas Schnauz",
+      "profilePath": "/uMz5wsgv6QQAgFI809SgCCbwYn9.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          },
+          {
+            "role": "Writer"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          },
+          {
+            "role": "Writer"
+          }
+        ]
+      },
+      "popularity": 0.7549,
+      "imdbId": "nm1041475"
+    },
+    {
+      "id": 147085,
+      "name": "Tina Parker",
+      "profilePath": "/qa4BFhrCGQKwqdTgLJ8S2rr95hD.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Francesca (voice)",
+            "episode": "S02E08",
+            "additionalRoleCount": 1
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Francesca Liddy",
+            "episode": "S03E02"
+          }
+        ]
+      },
+      "popularity": 0.7388,
+      "castOrderByMedia": {
+        "tv:1396": 628,
+        "tv:60059": 1155
+      },
+      "imdbId": "nm0662669"
+    },
+    {
+      "id": 1178637,
+      "name": "Todd Terry",
+      "profilePath": "/vB9zZNg8qZPlSijYs84F4LpwVpo.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "SAC Ramey",
+            "episode": "S02E03"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "SAC Austin Ramey",
+            "episode": "S06E13"
+          }
+        ]
+      },
+      "popularity": 0.5908,
+      "castOrderByMedia": {
+        "tv:1396": 650,
+        "tv:60059": 1186
+      },
+      "imdbId": "nm0856086"
+    },
+    {
+      "id": 66633,
+      "name": "Vince Gilligan",
+      "profilePath": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg",
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Director"
+          },
+          {
+            "role": "Writer"
+          },
+          {
+            "role": "Creator"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Director"
+          },
+          {
+            "role": "Writer"
+          },
+          {
+            "role": "Creator"
+          }
+        ]
+      },
+      "popularity": 2.5876,
+      "imdbId": "nm0319213"
+    },
+    {
+      "id": 2870318,
+      "name": "Wendy Scott",
+      "profilePath": null,
+      "rolesByMedia": {
+        "tv:1396": [
+          {
+            "role": "Character",
+            "label": "Nurse",
+            "episode": "S02E12"
+          }
+        ],
+        "tv:60059": [
+          {
+            "role": "Character",
+            "label": "Secretary",
+            "episode": "S02E09"
+          }
+        ]
+      },
+      "popularity": 0.1996,
+      "castOrderByMedia": {
+        "tv:1396": 745,
+        "tv:60059": 708
+      }
+    }
+  ]
+}
