@@ -1,4 +1,5 @@
 import type { Media, MediaType, PersonCredit, PersonResult } from '../types';
+import breakingBadBetterCallSaulFixture from '../mocks/breaking-bad-better-call-saul.json';
 
 const API_BASE = 'https://api.themoviedb.org/3';
 const IMAGE_BASE = 'https://image.tmdb.org/t/p';
@@ -18,6 +19,8 @@ interface CastMember {
   name: string;
   profile_path: string | null;
   character?: string;
+  order?: number;
+  popularity?: number;
   roles?: Array<{ credit_id?: string; character: string }>;
 }
 
@@ -25,6 +28,7 @@ interface CrewMember {
   id: number;
   name: string;
   profile_path: string | null;
+  popularity?: number;
   job?: string;
   department?: string;
   roles?: Array<{ credit_id?: string; job: string }>;
@@ -52,6 +56,15 @@ interface TvSeason {
     cast?: Array<{ id: number }>;
     guest_stars?: Array<{ id: number }>;
   }>;
+}
+
+interface ExternalIds {
+  imdb_id: string | null;
+}
+
+function useTmdbMocks(): boolean {
+  return import.meta.env.DEV
+    && import.meta.env.VITE_USE_TMDB_MOCKS !== 'false';
 }
 
 async function request<T>(path: string): Promise<T> {
@@ -82,6 +95,12 @@ async function request<T>(path: string): Promise<T> {
 }
 
 export async function searchMedia(query: string): Promise<Media[]> {
+  if (useTmdbMocks()) {
+    const normalized = query.trim().toLowerCase();
+    const media = breakingBadBetterCallSaulFixture.media as Media[];
+    return media.filter((item) => item.title.toLowerCase().includes(normalized));
+  }
+
   const data = await request<{ results: MultiSearchItem[] }>(
     `/search/multi?query=${encodeURIComponent(query)}&include_adult=false`,
   );
@@ -108,6 +127,24 @@ export function getProfileUrl(path: string | null, size: 'w185' | 'w342' = 'w185
   return path ? `${IMAGE_BASE}/${size}${path}` : null;
 }
 
+export function getImdbUrl(imdbId: string | undefined): string | null {
+  return imdbId ? `https://www.imdb.com/name/${encodeURIComponent(imdbId)}/` : null;
+}
+
+export function getCharacterSearchUrl(character: string, mediaTitle: string): string {
+  return `https://www.google.com/search?q=${encodeURIComponent(`${character} ${mediaTitle}`)}`;
+}
+
+export async function getPersonExternalIds(personId: number): Promise<string | undefined> {
+  if (useTmdbMocks()) {
+    const fixturePerson = (breakingBadBetterCallSaulFixture.results as PersonResult[])
+      .find((person) => person.id === personId);
+    return fixturePerson?.imdbId;
+  }
+  const externalIds = await request<ExternalIds>(`/person/${personId}/external_ids`);
+  return externalIds.imdb_id ?? undefined;
+}
+
 function addRole(
   people: Map<number, PersonResult>,
   id: number,
@@ -115,6 +152,7 @@ function addRole(
   profilePath: string | null,
   mediaKey: string,
   credit: PersonCredit,
+  prominence?: number,
 ) {
   const person = people.get(id) ?? {
     id,
@@ -123,8 +161,24 @@ function addRole(
     rolesByMedia: {},
   };
   if (!person.profilePath && profilePath) person.profilePath = profilePath;
+  if (prominence !== undefined) {
+    person.popularity = Math.max(person.popularity ?? 0, prominence);
+  }
   const roles = person.rolesByMedia[mediaKey] ?? [];
-  if (!roles.some((existing) => existing.role === credit.role && existing.label === credit.label)) {
+  if (credit.role === 'Character') {
+    const characterIndex = roles.findIndex((existing) => existing.role === 'Character');
+    if (characterIndex >= 0) {
+      roles[characterIndex] = {
+        ...roles[characterIndex],
+        additionalRoleCount: Math.max(
+          roles[characterIndex].additionalRoleCount ?? 0,
+          credit.additionalRoleCount ?? 0,
+        ),
+      };
+    } else {
+      roles.push(credit);
+    }
+  } else if (!roles.some((existing) => existing.role === credit.role && existing.label === credit.label)) {
     roles.push(credit);
   }
   person.rolesByMedia[mediaKey] = roles;
@@ -135,22 +189,60 @@ export async function normalizeMediaCredits(media: Media): Promise<Map<number, P
   const people = new Map<number, PersonResult>();
   const mediaKey = `${media.mediaType}:${media.id}`;
 
+  if (useTmdbMocks()) {
+    const fixtureMedia = breakingBadBetterCallSaulFixture.media as Media[];
+    const isCachedMedia = fixtureMedia.some(
+      (fixtureItem) => fixtureItem.id === media.id && fixtureItem.mediaType === media.mediaType,
+    );
+    if (!isCachedMedia) {
+      throw new Error('This local development fixture only supports Breaking Bad and Better Call Saul.');
+    }
+
+    const mediaKey = `tv:${media.id}`;
+    const fixturePeople = breakingBadBetterCallSaulFixture.results as PersonResult[];
+    return new Map(
+      fixturePeople
+        .filter((person) => person.rolesByMedia[mediaKey])
+        .map((person) => [
+          person.id,
+          {
+            id: person.id,
+            name: person.name,
+            profilePath: person.profilePath,
+            imdbId: person.imdbId,
+            popularity: person.popularity,
+            castOrderByMedia: person.castOrderByMedia,
+            rolesByMedia: {
+              [mediaKey]: person.rolesByMedia[mediaKey],
+            },
+          },
+        ]),
+    );
+  }
+
   if (media.mediaType === 'movie') {
     const credits = await request<MovieCredits>(`/movie/${media.id}/credits`);
     credits.cast.forEach((person) => {
       addRole(people, person.id, person.name, person.profile_path, mediaKey, {
         role: 'Character',
         label: person.character?.trim() || 'Unknown character',
-      });
+      }, person.popularity);
+      const normalized = people.get(person.id);
+      if (normalized) {
+        normalized.castOrderByMedia = {
+          ...(normalized.castOrderByMedia ?? {}),
+          [mediaKey]: person.order ?? Number.MAX_SAFE_INTEGER,
+        };
+      }
     });
     credits.crew.forEach((person) => {
       const job = person.job?.toLowerCase() ?? '';
       const department = person.department?.toLowerCase() ?? '';
       if (job === 'director' || department === 'directing') {
-        addRole(people, person.id, person.name, person.profile_path, mediaKey, { role: 'Director' });
+        addRole(people, person.id, person.name, person.profile_path, mediaKey, { role: 'Director' }, person.popularity);
       }
       if (job.includes('writer') || department === 'writing') {
-        addRole(people, person.id, person.name, person.profile_path, mediaKey, { role: 'Writer' });
+        addRole(people, person.id, person.name, person.profile_path, mediaKey, { role: 'Writer' }, person.popularity);
       }
     });
   } else {
@@ -161,18 +253,25 @@ export async function normalizeMediaCredits(media: Media): Promise<Map<number, P
     credits.cast.forEach((person) => {
       const characters = person.roles?.map((role) => role.character?.trim())
         .filter((character): character is string => Boolean(character)) ?? [];
+      const prominence = person.popularity ?? 0;
       if (characters.length === 0) {
         addRole(people, person.id, person.name, person.profile_path, mediaKey, {
           role: 'Character',
           label: 'Unknown character',
-        });
+        }, prominence);
       } else {
-        characters.forEach((character) => {
-          addRole(people, person.id, person.name, person.profile_path, mediaKey, {
-            role: 'Character',
-            label: character,
-          });
-        });
+        addRole(people, person.id, person.name, person.profile_path, mediaKey, {
+          role: 'Character',
+          label: characters[0],
+          additionalRoleCount: Math.max(characters.length - 1, 0),
+        }, prominence);
+      }
+      const normalized = people.get(person.id);
+      if (normalized) {
+        normalized.castOrderByMedia = {
+          ...(normalized.castOrderByMedia ?? {}),
+          [mediaKey]: person.order ?? Number.MAX_SAFE_INTEGER,
+        };
       }
     });
     credits.crew.forEach((person) => {
@@ -180,10 +279,10 @@ export async function normalizeMediaCredits(media: Media): Promise<Map<number, P
       const job = person.job?.toLowerCase() ?? '';
       const department = person.department?.toLowerCase() ?? '';
       if (job === 'director' || jobs.includes('director') || department === 'directing') {
-        addRole(people, person.id, person.name, person.profile_path, mediaKey, { role: 'Director' });
+        addRole(people, person.id, person.name, person.profile_path, mediaKey, { role: 'Director' }, person.popularity);
       }
       if (job.includes('writer') || jobs.includes('writer') || department === 'writing') {
-        addRole(people, person.id, person.name, person.profile_path, mediaKey, { role: 'Writer' });
+        addRole(people, person.id, person.name, person.profile_path, mediaKey, { role: 'Writer' }, person.popularity);
       }
     });
     details.created_by.forEach((person) => {
@@ -198,6 +297,20 @@ export async function getFirstTvEpisodeAppearances(
   tvId: number,
   personIds: number[],
 ): Promise<Map<number, string>> {
+  if (useTmdbMocks()) {
+    const mediaKey = `tv:${tvId}`;
+    const fixturePeople = breakingBadBetterCallSaulFixture.results as PersonResult[];
+    const episodes = new Map<number, string>();
+    fixturePeople.forEach((person) => {
+      if (!personIds.includes(person.id)) return;
+      const characterCredit = person.rolesByMedia[mediaKey]?.find(
+        (credit) => credit.role === 'Character',
+      );
+      if (characterCredit?.episode) episodes.set(person.id, characterCredit.episode);
+    });
+    return episodes;
+  }
+
   if (personIds.length === 0) return new Map();
 
   const ids = new Set(personIds);
