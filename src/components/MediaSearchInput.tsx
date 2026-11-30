@@ -20,6 +20,15 @@ export function MediaSearchInput({ label, placeholder, selected, onSelect }: Pro
   const requestId = useRef(0);
 
   useEffect(() => {
+    if (selected) {
+      setResults([]);
+      setError('');
+      setLoading(false);
+      setOpen(false);
+      setActiveIndex(-1);
+      return;
+    }
+
     if (!query.trim() || query.trim().length < 2) {
       setResults([]);
       setError('');
@@ -50,7 +59,7 @@ export function MediaSearchInput({ label, placeholder, selected, onSelect }: Pro
     }, 300);
 
     return () => window.clearTimeout(timeout);
-  }, [query]);
+  }, [query, selected]);
 
   function choose(media: Media) {
     onSelect(media);
