@@ -1,6 +1,7 @@
 # Media Crossmatch
 
-A client-only React app for finding actors and creators shared by two movies or TV series.
+A client-only React app for finding actors and creators shared by two movies or TV series. Made as a Vibecoding excercise in 2 hours. Live version available here:
+https://ccc.poleski.pl
 
 ## Authors
 
